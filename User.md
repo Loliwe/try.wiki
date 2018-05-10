@@ -1,0 +1,5 @@
+- name `String`
+- createdAt `Date`
+- email `String`
+- password `String`
+- id `Number`
