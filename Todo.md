@@ -1,0 +1,4 @@
+- title `String`
+- description `String`
+- stars `array` of `User.email`
+- id `Number`
